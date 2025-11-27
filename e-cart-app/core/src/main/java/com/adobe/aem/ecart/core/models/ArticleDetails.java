@@ -29,6 +29,9 @@ public class ArticleDetails {
 	@ValueMapValue
     private String articledesc;
 	
+	@ValueMapValue
+	private String articletext;
+	
 	@OSGiService
 	private UserService  userService;
 	
